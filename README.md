@@ -206,4 +206,4 @@ The `docs/` directory contains the project planning materials, including:
 
 ## Video Walkthrough
 
-Video link: To be added
+[Watch the Assignment Tracker Video Walkthrough](https://docs.google.com/videos/d/1IoUGD1oqgzqT-H2Ofy_h0MvFpT-K22wB4CmFOFbxquk/play?usp=sharing)
